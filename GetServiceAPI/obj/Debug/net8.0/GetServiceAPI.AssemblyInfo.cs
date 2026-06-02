@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GetServiceAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b93fe7a70e54902ec59bbba330ee2cda88239a14")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+49821be04fb54a054f3979355c56c114710fcf1a")]
 [assembly: System.Reflection.AssemblyProductAttribute("GetServiceAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GetServiceAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
