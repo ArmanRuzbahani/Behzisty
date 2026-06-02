@@ -1,0 +1,12 @@
+﻿using MediatR;
+using Participation.Domain.Entity;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Participation.Application.Feature.CashCard.Request.Query
+{
+    public sealed record GetAllCashCardQuery() : IRequest<IEnumerable<CashCardDto>>;
+}

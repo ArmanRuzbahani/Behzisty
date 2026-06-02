@@ -1,0 +1,15 @@
+version: '3.4'
+
+services:
+  identity.api:
+    image: ${DOCKER_REGISTRY-}identityapi
+    build:
+      context: .
+      dockerfile: Identity.Api/Dockerfile
+
+  participation.api:
+    image: ${DOCKER_REGISTRY-}participationapi
+    build:
+      context: .
+      dockerfile: Participation.Api/Dockerfile
+

@@ -1,0 +1,48 @@
+[
+  {
+    "ContainingType": "GetServiceAPI.Controllers.CenterController",
+    "Method": "GetAllCenters",
+    "RelativePath": "api/Center/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GetServiceAPI.Controllers.CityController",
+    "Method": "GetAllCities",
+    "RelativePath": "api/City/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GetServiceAPI.Controllers.CityController",
+    "Method": "GetCitiesByProvince",
+    "RelativePath": "api/City/by-province/{provinceId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "provinceId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GetServiceAPI.Controllers.ProvinceController",
+    "Method": "GetAllProvinces",
+    "RelativePath": "api/Province/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

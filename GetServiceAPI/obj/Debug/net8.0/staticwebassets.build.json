@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "g4wIH2scv3qDQTEMMFbSWtwVzQWeXlX31pqmQXv+Hvg=",
+  "Source": "GetServiceAPI",
+  "BasePath": "_content/GetServiceAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,14 @@
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\bin\Debug\net8.0\Infrastrucur.deps.json
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\bin\Debug\net8.0\Infrastrucur.runtimeconfig.json
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\bin\Debug\net8.0\Infrastrucur.dll
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\bin\Debug\net8.0\Infrastrucur.pdb
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\obj\Debug\net8.0\Infrastrucur.csproj.AssemblyReference.cache
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\obj\Debug\net8.0\Infrastrucur.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\obj\Debug\net8.0\Infrastrucur.AssemblyInfoInputs.cache
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\obj\Debug\net8.0\Infrastrucur.AssemblyInfo.cs
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\obj\Debug\net8.0\Infrastrucur.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\obj\Debug\net8.0\Infrastrucur.dll
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\obj\Debug\net8.0\refint\Infrastrucur.dll
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\obj\Debug\net8.0\Infrastrucur.pdb
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\obj\Debug\net8.0\Infrastrucur.genruntimeconfig.cache
+C:\Users\ASUS\OneDrive\Desktop\بهزیستی\Infrastrucur\obj\Debug\net8.0\ref\Infrastrucur.dll
